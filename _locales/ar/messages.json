@@ -1,1 +1,74 @@
-{}
+{
+  "extensionName": {
+    "message": "Netflix Rewind 1 sec"
+  },
+  "extensionDescription": {
+    "message": "تقديم وإرجاع الفيديو بعدد ثوانٍ تحدده (قابل للتعديل)"
+  },
+  "debugPluginLoaded": {
+    "message": "تم تحميل إضافة '$EXTENSIONNAME$'."
+  },
+  "debugCouldNotLoadSettings": {
+    "message": "تعذّر تحميل إعدادات $EXTENSIONNAME$، وسيُستخدم الوضع الافتراضي…"
+  },
+  "optionsTitle": {
+    "message": "خيارات $EXTENSIONNAME$"
+  },
+  "optionsKeyboardControlsRewind": {
+    "message": "استخدم $BTN1$ للرجوع بمقدار $SECONDS$ ثانية"
+  },
+  "optionsKeyboardControlsForward": {
+    "message": "استخدم $BTN1$ للتقديم بمقدار $SECONDS$ ثانية"
+  },
+  "optionsCustomizationIntroduction": {
+    "message": "يمكنك تغيير عدد الثواني للرجوع أو التقديم، وتعديل المفاتيح المستخدمة."
+  },
+  "optionsNoteNetflixDefaults": {
+    "message": "القيمة الافتراضية للتقديم في Netflix هي 10 ثوانٍ."
+  },
+  "optionsPermissionError": {
+    "message": "تحتاج الإضافة إلى إذن للوصول إلى نطاق Netflix.com.<br>يرجى منح الإذن من إعدادات المتصفح."
+  },
+  "optionsRequestPermission": {
+    "message": "طلب الإذن"
+  },
+  "optionsForwardSeconds": {
+    "message": "ثواني التقديم"
+  },
+  "optionsRewindSeconds": {
+    "message": "ثواني الرجوع"
+  },
+  "optionsRewindKey": {
+    "message": "مفتاح الرجوع"
+  },
+  "optionsForwardKey": {
+    "message": "مفتاح التقديم"
+  },
+  "optionsResetToDefaults": {
+    "message": "إعادة الإعدادات الافتراضية"
+  },
+  "optionsDefaultsSaved": {
+    "message": "تم حفظ الإعدادات الافتراضية!"
+  },
+  "optionsSave": {
+    "message": "حفظ"
+  },
+  "optionsSaved": {
+    "message": "تم الحفظ!"
+  },
+  "optionsSourceCode": {
+    "message": "الشيفرة المصدرية"
+  },
+  "optionsTranslate": {
+    "message": "ساعد في ترجمة الإضافة"
+  },
+  "optionsReportIssue": {
+    "message": "الإبلاغ عن مشكلة"
+  },
+  "optionsRequestFeature": {
+    "message": "طلب ميزة"
+  },
+  "optionsDonate": {
+    "message": "ادعمني بقهوة"
+  }
+}
